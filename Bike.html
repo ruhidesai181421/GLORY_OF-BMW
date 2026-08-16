@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>BMW Bikes — 2025 New Models | Glory of BMW</title>
+<style>
+  :root{
+    --bg:#000;
+    --panel:#050505;
+    --muted:#bfbfbf;
+    --accent:#00bfff;
+    --card-border: rgba(255,255,255,0.06);
+    --glass: rgba(255,255,255,0.03);
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    font-family:Inter, Arial, sans-serif;
+    background:black;
+    color:white;
+    -webkit-font-smoothing:antialiased;
+    line-height:1.45;
+  }
+
+  header.site-header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+    padding:20px 40px;
+    background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent);
+    position:sticky;
+    top:0;
+    z-index:50;
+  }
+  .brand { display:flex; align-items:center; gap:14px; }
+  .brand img{ width:68px; height:50px; object-fit:contain; border-radius:6px; background:#111; padding:6px; }
+  .brand h1{ margin:0; font-size:20px; letter-spacing:1.6px; color:deepskyblue; font-weight:800; }
+  nav.primary{ display:flex; gap:18px; align-items:center; }
+  nav.primary a{ color:#fff; text-decoration:none; font-weight:600; opacity:0.9; }
+  nav.primary a:hover{ color:deepskyblue; text-decoration:none; }
+
+  .hero{
+    padding:10px;
+    text-align:center;
+  }
+  .hero h2{
+    font-size:34px; margin:0 0 8px; letter-spacing:1px; color:#fff;
+  }
+  .hero p{ color:var(--muted); max-width:920px; margin:0 auto; font-size:15px; }
+
+  .models {
+    display:flex;
+    flex-direction:column;
+    gap:36px;
+    padding:30px 48px 60px;
+    max-width:1200px;
+    margin:0 auto;
+  }
+
+  .model-card{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:26px;
+    align-items:center;
+    background: linear-gradient(180deg, rgba(255,255,255,0.01), var(--panel));
+    border:1px solid var(--card-border);
+    padding:20px;
+    border-radius:12px;
+    overflow:hidden;
+    position:relative;
+    transition: transform .35s ease, box-shadow .35s ease;
+  }
+  .model-card:hover{ transform: translateY(-6px); box-shadow: 0 18px 50px rgba(0,0,0,0.6); }
+
+  .model-card.even{ direction:ltr; }
+  .model-card.odd{ direction:rtl; }
+  .model-card.odd .model-media, .model-card.odd .model-content{ direction:ltr; }
+
+  .model-media{
+    min-height:220px;
+    border-radius:10px;
+    overflow:hidden;
+    background:var(--glass);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .model-media img{ object-fit:cover; display:block; }
+
+  .model-content{
+    padding:8px 12px;
+  }
+  .model-title{
+    font-weight:800;
+    font-size:22px;
+    letter-spacing:0.4px;
+    margin:0 0 8px;
+    color:#fff;
+    display:flex;
+    align-items:center;
+    gap:12px;
+  }
+  .label-new{
+    background:linear-gradient(90deg,deepskyblue,#00ffcc);
+    color:#000;
+    font-weight:700;
+    padding:5px 10px;
+    border-radius:999px;
+    font-size:12px;
+    box-shadow:0 6px 18px rgba(0,191,255,0.08);
+  }
+
+  .desc { color:var(--muted); margin:0 0 12px; font-size:14px; }
+
+  .specs{
+    display:flex; gap:18px; flex-wrap:wrap; margin-bottom:12px;
+  }
+  .spec{
+    background: rgba(255,255,255,0.02);
+    padding:8px 12px;
+    border-radius:8px;
+    font-size:13px;
+    color:var(--muted);
+    border:1px solid rgba(255,255,255,0.02);
+  }
+
+  .price-row{
+    display:flex; align-items:center; justify-content:space-between; gap:12px;
+    margin-top:6px;
+  }
+  .meta{ color:var(--muted); font-size:13px; margin-top:8px; }
+
+  footer.site-footer{
+    border-top:1px solid rgba(255,255,255,0.06);
+    padding:0px 0px;
+    margin-top:20px;
+    color:var(--muted);
+  }
+  .footer-bottom{ text-align:center; color:#888; margin-top:22px; font-size:13px; }
+
+  @media (max-width:880px){
+    .model-card{ grid-template-columns: 1fr; direction:ltr; }
+    .model-card.odd{ direction:ltr; }
+    header.site-header{ padding:14px 18px; }
+    .hero{ padding:22px 18px; }
+    .models{ padding:18px; gap:22px; }
+    .footer-grid{ grid-template-columns:1fr; padding-bottom:10px; }
+  }
+
+  .accent-line{
+    width:60px; height:3px; background:linear-gradient(90deg,var(--accent),#00ffcc); border-radius:3px; margin:12px auto 18px;
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="brand">
+    <img src="bmw logo.png" alt="BMW Logo">
+    <h1>Glory of BMW (Bike)</h1>
+  </div>
+
+  <nav class="primary" aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="Cars.html">Cars</a>
+    <a href="Bike.html" style="color: deepskyblue;">Bikes</a>
+    <a href="Services.html">Services</a>
+    <a href="About us.html">About</a>
+    <a href="Contact us.html">Contact</a>
+     </nav>
+</header> 
+<section class="hero">
+  <h2>2025 — New BMW Bike Models</h2>
+  <div class="accent-line"></div>
+  <p>Explore BMW Motorrad’s 2025 bike lineup — advanced engines, refined chassis, and purpose-built machines for road and adventure. Click any image to view high-res.</p>
+</section>
+<section class="models">
+  <article class="model-card even">
+    <div class="model-media">
+      <img src="BMW S1000RR.jfif" alt="BMW S1000RR 2025" width="550px" height="400px">
+    </div>
+
+    <div class="model-content">
+      <div class="model-title"><span>BMW S1000RR (2025)</span><span class="label-new">New Gen</span></div>
+      <p class="desc">A track-bred superbike refined for road use — featuring razor-sharp handling, advanced electronics and a high-revving inline-four that defines top-level performance. Perfect for long tours, it offers plenty of luggage options, advanced rider aids, and confidence-inspiring off-road manners.</p>
+
+      <div class="specs">
+        <div class="spec">Engine: 999cc inline-4</div>
+        <div class="spec">Power: ~210 hp</div>
+        <div class="spec">0-100 km/h: ~3.0s</div>
+      </div>
+
+      <div class="price-row">
+        <div>
+          <div class="price">Est. ₹ 16–20 Lakh*</div>
+          <div class="meta">Performance sport segment</div>
+        </div>
+      </div>
+    </div>
+  </article>
+  <article class="model-card odd">
+    <div class="model-media">
+      <img src="Bmw M1000rr.jpg" alt="BMW M1000RR 2025" width="550px" height="400px">
+    </div>
+
+    <div class="model-content">
+      <div class="model-title"><span>BMW M1000RR (2025)</span><span class="label-new">Track Focus</span></div>
+      <p class="desc">BMW’s ultimate homologation superbike — engineered with race-proven upgrades, carbon components and electronics for absolute lap-time performance. It features advanced aerodynamics (winglets), competition suspension, and a high-revving inline-4 that delivers blistering acceleration and precision on corners.</p>
+
+      <div class="specs">
+        <div class="spec">Engine: 999cc inline-4 (race-tuned)</div>
+        <div class="spec">Power: ~215+ hp</div>
+        <div class="spec">Special: Carbon aero package</div>
+      </div>
+
+      <div class="price-row">
+        <div>
+          <div class="price">Est. ₹ 25 Lakh+*</div>
+          <div class="meta">Limited & track-oriented</div>
+        </div>
+      </div>
+    </div>
+  </article>
+  <article class="model-card even">
+    <div class="model-media">
+      <img src="Bmw g310 R.jpg" alt="BMW G310R 2025" width="550px" height="400px">
+    </div>
+
+    <div class="model-content">
+      <div class="model-title"><span>BMW G310R (2025)</span><span class="label-new">Urban</span></div>
+      <p class="desc">A nimble streetfighter crafted for city riding — lightweight chassis, accessible performance and BMW’s signature premium finish in an affordable package.</p>
+
+      <div class="specs">
+        <div class="spec">Engine: 313cc single-cylinder</div>
+        <div class="spec">Power: ~34 hp</div>
+        <div class="spec">Use: Daily commuter</div>
+      </div>
+
+      <div class="price-row">
+        <div>
+          <div class="price">Est. ₹ 2.5–3.5 Lakh*</div>
+          <div class="meta">Entry-level premium</div>
+        </div>
+      </div>
+    </div>
+  </article>
+  <article class="model-card odd">
+    <div class="model-media">
+      <img src="Bmw 310 gs.jpeg" alt="BMW G310GS 2025" width="550px" height="400px">
+    </div>
+
+    <div class="model-content">
+      <div class="model-title"><span>BMW G310GS (2025)</span><span class="label-new">Adventure</span></div>
+      <p class="desc">The adventure-ready variant of G310 — raised suspension, off-road ergonomics and protective bodywork to take on light trails and weekend escapes.</p>
+
+      <div class="specs">
+        <div class="spec">Engine: 313cc single-cylinder</div>
+        <div class="spec">Power: ~34 hp</div>
+        <div class="spec">Feature: Off-road suspension</div>
+      </div>
+
+      <div class="price-row">
+        <div>
+          <div class="price">Est. ₹ 3–4 Lakh*</div>
+          <div class="meta">Light adventure segment</div>
+        </div>
+      </div>
+    </div>
+  </article>
+  <article class="model-card even">
+    <div class="model-media">
+      <img src="Bmw R 1300 gs.jpeg" alt="BMW R1300GS 2025"width="550px" height="400px">
+    </div>
+
+    <div class="model-content">
+      <div class="model-title"><span>BMW R1300GS (2025)</span><span class="label-new">ADV Flagship</span></div>
+      <p class="desc">The new-generation GS with a potent 1300cc powerplant, advanced electronic aids and long-travel suspension — engineered for global adventure and ultimate rider confidence.</p>
+
+      <div class="specs">
+        <div class="spec">Engine: 1300cc boxer twin</div>
+        <div class="spec">Power: ~145 hp</div>
+        <div class="spec">Feature: Adaptive suspension</div>
+      </div>
+
+      <div class="price-row">
+        <div>
+          <div class="price">Est. ₹ 20–25 Lakh*</div>
+          <div class="meta">Premium adventure class</div>
+        </div>
+      </div>
+    </div>
+  </article>
+  <article class="model-card odd">
+    <div class="model-media">
+      <img src="Bmw R 1250 gas adventure .jpg" alt="BMW R1250GS Adventure 2025"width="550px" height="400px">
+    </div>
+
+    <div class="model-content">
+      <div class="model-title"><span>BMW R1250GS Adventure (2025)</span><span class="label-new">Touring</span></div>
+      <p class="desc">A long-distance touring powerhouse with boxer torque, rugged luggage options and rider comforts designed for multi-day expeditions and on-road dominance.</p>
+
+      <div class="specs">
+        <div class="spec">Engine: 1254cc boxer twin</div>
+        <div class="spec">Power: ~136 hp</div>
+        <div class="spec">Feature: Touring ergonomics</div>
+      </div>
+
+      <div class="price-row">
+        <div>
+          <div class="price">Est. ₹ 18–22 Lakh*</div>
+          <div class="meta">Adventure touring segment</div>
+        </div>
+      </div>
+    </div>
+  </article>
+  <article class="model-card even">
+    <div class="model-media">
+      <img src="Bmw f90 xr.jpeg" alt="BMW F900XR 2025" width="550px" height="400px">
+    </div>
+
+    <div class="model-content">
+      <div class="model-title"><span>BMW F900XR (2025)</span><span class="label-new">Sport-Tourer</span></div>
+      <p class="desc">A versatile sport-touring bike that balances dynamic performance with touring comfort, featuring a responsive twin and rider-oriented tech.</p>
+
+      <div class="specs">
+        <div class="spec">Engine: 895cc twin</div>
+        <div class="spec">Power: ~105 hp</div>
+        <div class="spec">Feature: Rider modes & cruise</div>
+      </div>
+
+      <div class="price-row">
+        <div>
+          <div class="price">Est. ₹ 9–12 Lakh*</div>
+          <div class="meta">Sport-touring range</div>
+        </div>
+      </div>
+    </div>
+  </article>
+  <article class="model-card odd">
+    <div class="model-media">
+      <img src="Bmw R18.jpg" alt="BMW R18 Classic 2025" width="550px" height="400px">
+    </div>
+
+    <div class="model-content">
+      <div class="model-title"><span>BMW R18 Classic (2025)</span><span class="label-new">Cruiser</span></div>
+      <p class="desc">A heavyweight cruiser paying homage to BMW’s heritage — massive displacement, chrome detailing and handcrafted character for relaxed, luxurious riding.</p>
+
+      <div class="specs">
+        <div class="spec">Engine: 1800cc boxer twin</div>
+        <div class="spec">Power: ~91 hp</div>
+        <div class="spec">Feature: Retro styling & chrome</div>
+      </div>
+
+      <div class="price-row">
+        <div>
+          <div class="price">Est. ₹ 22–30 Lakh*</div>
+          <div class="meta">Luxury cruiser segment</div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+</section>
+<footer class="site-footer">
+  <div>
+      <p style="color:white;text-align:center;">Driven by Passion. Born to Perform. <br>Discover BMW Motorrad’s latest machines, engineering highlights and ownership experience — crafted for riders who demand excellence.</p>
+    </div>
+
+  <div class="footer-bottom">
+    <div style="margin-top:6px;color:#666;font-size:13px">*All prices are estimates. Please check your local dealer for exact on-road pricing & availability.</div>
+    <div>© 2025 Glory of BMW | Designed & Developed by <strong>Desai Ruhi Rahimbhai</strong></div>
+  </div>
+</footer>
+</body>
+</html>

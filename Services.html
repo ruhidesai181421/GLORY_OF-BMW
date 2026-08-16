@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMW Services</title>
+
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    color: silver;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  header.site-header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+    padding:5px 48px;
+    border-bottom:1px solid rgba(255,255,255,0.06);
+    background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent);
+    top:0;
+    z-index:50;
+  }
+  .brand { display:flex; align-items:center; gap:14px; }
+  .brand img{ width:68px; height:50px; object-fit:contain; border-radius:6px; background:#111; padding:6px; }
+  .brand h1{ margin:0; font-size:20px; letter-spacing:1.6px; color:deepskyblue; font-weight:800; }
+  nav.primary{ display:flex; gap:18px; align-items:center; }
+  nav.primary a{ color:#fff; text-decoration:none; font-weight:600; opacity:0.9; }
+  nav.primary a:hover{ color:deepskyblue; text-decoration:none; }
+  .main-title {
+    text-align: center;
+    color: dodgerblue;
+    margin: 10px 0;
+    font-size: 30px;
+  }
+
+  .services-container {
+    width: 85%;
+    margin: auto;
+    margin-top: 10px;
+  }
+
+  .service-box {
+    border: 1px solid #333;
+    padding: 12px;
+    margin: 12px 0;
+    border-radius: 8px;
+    background-color: #0c0c0c;
+  }
+
+  .service-box h2 {
+    margin: 0;
+    color: #00bfff;
+    font-size: 20px;
+  }
+
+  .service-box p {
+    margin-top: 5px;
+    color: #ccc;
+    font-size: 15px;
+  }
+
+  .book-service {
+    width: 70%;
+    margin: auto;
+    background-color: #0e0e0e;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #444;
+  }
+
+  .book-service h2 {
+    text-align: center;
+    color: #00bfff;
+    margin: 5px 0 10px 0;
+    font-size: 22px;
+  }
+
+  .book-service input,
+  .book-service select,
+  .book-service textarea {
+    width: 96%;
+    padding: 8px;
+    margin: 6px 0;
+    border-radius: 6px;
+    border: 1px solid #666;
+    background-color: black;
+    color: white;
+    font-size: 14px;
+  }
+
+  .book-btn {
+    background-color: #00bfff;
+    border: none;
+    width: 100%;
+    padding: 8px;
+    color: black;
+    font-weight: bold;
+    margin-top: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+
+  .book-btn:hover {
+    background-color: #0099cc;
+  }
+
+ 
+    footer {
+      background-color: black;
+      border-top: 3px solid skyblue;
+      text-align: center;
+      color: white;
+    }
+
+    footer a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    footer a:hover { color: gray; }
+
+    .footer-line {
+      width: 120px;
+      height: 2px;
+      background-color: grey;
+    }
+
+    .names {
+      font-size: 18px;
+      margin-top: 5px;
+      color: silver;
+    }
+</style>
+</head>
+
+<body>
+<header>
+<header class="site-header">
+  <div class="brand">
+    <img src="bmw logo.png" alt="BMW Logo">
+    <h1>Glory of BMW</h1>
+  </div>
+
+  <nav class="primary" aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="Cars.html">Cars</a>
+    <a href="Bike.html">Bikes</a>
+    <a href="Services.html">Services</a>
+    <a href="About us.html"style="color: deepskyblue;">About</a>
+    <a href="Contact us.html">Contact</a>
+     </nav>
+</header> <hr>
+
+<h1 class="main-title">BMW Premium Services</h1>
+
+<div class="services-container">
+
+  <div class="service-box">
+    <h2>Engine Diagnostics & Performance Check</h2>
+    <p>Advanced BMW-certified tools ensure your engine operates at peak performance with smoothness and reliability.</p>
+  </div>
+
+  <div class="service-box">
+    <h2>BMW Oil & Filter Change</h2>
+    <p>High-quality BMW-approved oils and filters for smooth, long-lasting engine life.</p>
+  </div>
+
+  <div class="service-box">
+    <h2>Tyre & Brake Inspection</h2>
+    <p>Complete tyre rotation, brake pad check, disc cleaning & safety assurance.</p>
+  </div>
+
+  <div class="service-box">
+    <h2>AC & Cooling System Care</h2>
+    <p>Full AC service including coolant refill, vent cleaning, and cabin filter replacement.</p>
+  </div>
+
+  <div class="service-box">
+    <h2>Car/Bike Deep Interior Detailing</h2>
+    <p>Premium BMW interior cleaning, leather conditioning, dashboard polish & fragrance.</p>
+  </div>
+
+  <div class="service-box">
+    <h2>Complete Electrical Checkup</h2>
+    <p>Headlights, indicators, battery health, wiring inspection & BMW sensor diagnostics.</p>
+  </div>
+
+</div>
+
+<!-- BOOK SERVICE (Small & Clean) -->
+<div class="book-service">
+  <h2>Book a Service</h2>
+
+  <input type="text" placeholder="Full Name">
+  <input type="text" placeholder="Phone Number">
+  <input type="text" placeholder="Vehicle Model (Car/Bike)">
+  
+  <select>
+    <option>Select Service Type</option>
+    <option>General Service</option>
+    <option>Oil Change</option>
+    <option>Brake Service</option>
+    <option>Full Detailing</option>
+    <option>Engine Diagnostics</option>
+  </select>
+
+  <textarea rows="3" placeholder="Additional Notes"></textarea>
+
+  <button class="book-btn" type="submit" onclick="alert('Thankyou for Booking')">Book Services</button>
+</div>
+<footer>
+  <p style="font-size:20px;">Driven by Passion | Born to Perform</p>
+  <p>BMW builds machines that change the world — luxury, power and innovation.</p>
+
+    <div class="footer-links">
+       <ul>
+        <a href="index.html">Home </a> |
+        <a href="Cars.html">Car </a> |
+        <a href="Bikes.html">Bike </a> |
+        <a href="Contact us.html">Contact </a> |
+        <a href="About us.html">About </a> 
+      </ul>
+    </div>
+
+  <p class="names">
+    Designed By:~ <b>Desai Ruhi Rahimbhai</b> 
+
+  <p class="footer-bottom">© 2025 BMW India — Premimum Services Express</p>
+</footer>
+
+</body>
+</html>

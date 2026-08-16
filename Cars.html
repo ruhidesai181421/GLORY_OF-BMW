@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>BMW Cars — 2025 New Models | Glory of BMW</title>
+<style>
+  :root{
+    --bg:#000;
+    --panel:#050505;
+    --muted:#bfbfbf;
+    --accent:#00bfff;
+    --card-border: rgba(255,255,255,0.06);
+    --glass: rgba(255,255,255,0.03);
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    font-family:Inter, Arial, sans-serif;
+    background:var(--bg);
+    color:#fff;
+    -webkit-font-smoothing:antialiased;
+    line-height:1.45;
+  }
+
+  header.site-header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+    padding:20px 40px;
+    background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent);
+    position:sticky;
+    top:0;
+    z-index:50;
+  }
+  .brand { display:flex; align-items:center; gap:14px; }
+  .brand img{ width:68px; height:50px; object-fit:contain; border-radius:6px; background:#111; padding:6px; }
+  .brand h1{ margin:0; font-size:20px; letter-spacing:1.6px; color:deepskyblue; font-weight:800; }
+  nav.primary{ display:flex; gap:18px; align-items:center; }
+  nav.primary a{ color:#fff; text-decoration:none; font-weight:600; opacity:0.9; }
+  nav.primary a:hover{ color:deepskyblue; text-decoration:none; }
+
+  .hero{
+    padding:10px;
+    text-align:center;
+  }
+  .hero h2{
+    font-size:34px; margin:0 0 8px; letter-spacing:1px; color:#fff;
+  }
+  .hero p{ color:var(--muted); max-width:920px; margin:0 auto; font-size:15px; }
+
+  .models {
+    display:flex;
+    flex-direction:column;
+    gap:36px;
+    padding:30px 48px 60px;
+    max-width:1200px;
+    margin:0 auto;
+  }
+
+  .model-card{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:26px;
+    align-items:center;
+    background: linear-gradient(180deg, rgba(255,255,255,0.01), var(--panel));
+    border:1px solid var(--card-border);
+    padding:20px;
+    border-radius:12px;
+    overflow:hidden;
+    position:relative;
+    transition: transform .35s ease, box-shadow .35s ease;
+  }
+  .model-card:hover{ transform: translateY(-6px); box-shadow: 0 18px 50px rgba(0,0,0,0.6); }
+
+  .model-card.even{ direction:ltr; }
+  .model-card.odd{ direction:rtl; }
+  .model-card.odd .model-media, .model-card.odd .model-content{ direction:ltr; }
+
+  .model-media{
+    min-height:220px;
+    border-radius:10px;
+    overflow:hidden;
+    background:var(--glass);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .model-media img{object-fit:cover; display:block; }
+
+  .model-content{
+    padding:8px 12px;
+  }
+  .model-title{
+    font-weight:800;
+    font-size:22px;
+    letter-spacing:0.4px;
+    margin:0 0 8px;
+    color:#fff;
+    display:flex;
+    align-items:center;
+    gap:12px;
+  }
+  .label-new{
+    background:linear-gradient(90deg,deepskyblue,#00ffcc);
+    color:#000;
+    font-weight:700;
+    padding:5px 10px;
+    border-radius:999px;
+    font-size:12px;
+    box-shadow:0 6px 18px rgba(0,191,255,0.08);
+  }
+
+  .desc { color:var(--muted); margin:0 0 12px; font-size:14px; }
+
+  .specs{
+    display:flex; gap:18px; flex-wrap:wrap; margin-bottom:12px;
+  }
+  .spec{
+    background: rgba(255,255,255,0.02);
+    padding:8px 12px;
+    border-radius:8px;
+    font-size:13px;
+    color:var(--muted);
+    border:1px solid rgba(255,255,255,0.02);
+  }
+
+  .price-row{
+    display:flex; align-items:center; justify-content:space-between; gap:12px;
+    margin-top:6px;
+  }
+  .meta{ color:var(--muted); font-size:13px; margin-top:8px; }
+
+  footer.site-footer{
+    border-top:1px solid rgba(255,255,255,0.06);
+    padding:0px 0px;
+    margin-top:20px;
+    color:var(--muted);
+  }
+  .footer-bottom{ text-align:center; color:#888; margin-top:15px; font-size:13px; }
+
+  @media (max-width:880px){
+    .model-card{ grid-template-columns: 1fr; direction:ltr; }
+    .model-card.odd{ direction:ltr; }
+    header.site-header{ padding:14px 18px; }
+    .hero{ padding:22px 18px; }
+    .models{ padding:18px; gap:22px; }
+    .footer-grid{ grid-template-columns:1fr; padding-bottom:10px; }
+  }
+
+  .accent-line{
+    width:60px; height:3px; background:linear-gradient(90deg,var(--accent),#00ffcc); border-radius:2px; margin:10px auto 15px;
+  }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="brand">
+    <img src="bmw logo.png" alt="BMW Logo">
+    <h1>Glory of BMW (Car)</h1>
+  </div>
+
+  <nav class="primary" aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="Cars.html" style="color: deepskyblue;">Cars</a>
+    <a href="Bike.html">Bikes</a>
+    <a href="Services.html">Services</a>
+    <a href="About us.html">About</a>
+    <a href="Contact us.html">Contact</a>
+     </nav>
+</header> 
+<section class="hero">
+  <h2>2025 — New BMW Car Models</h2>
+  <div class="accent-line"></div>
+  <p>Discover the freshest BMW models of 2025 — redesigned engineering, electrified powertrains, and bold new luxury. Click "Learn more" to explore model highlights and estimated pricing.</p>
+</section>
+
+<section class="models">
+
+  <article class="model-card even">
+    <div class="model-media">
+      <img src="BMW X3.jfif" alt="BMW X3 2025" width="550" height="300">
+    </div>
+
+    <div class="model-content">
+      <div class="model-title"><span>BMW X3 (2025)</span><span class="label-new">NEW 2025</span></div>
+      <p class="desc">Refreshed mid-size SUV with sharper styling, improved chassis, and new hybrid powertrain options — built for daily comfort and off-road confidence.</p>
+
+      <div class="specs">
+        <div class="spec">Engine: 2.0L Turbo / PHEV option</div>
+        <div class="spec">Power: 250 - 380 hp (depending on trim)</div>
+        <div class="spec">Drive: AWD available</div>
+      </div>
+
+      <div class="price-row">
+        <div>
+          <div class="price">Est. ₹ 63–88 Lakh*</div>
+          <div class="meta">India / Approx. ex-showroom</div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="model-card odd">
+    <div class="model-media">
+      <img src="Bmw m5 2025.jpg" alt="BMW M5 2025" width="550" height="400">
+    </div>
+
+    <div class="model-content">
+      <div class="model-title"><span>BMW M5 (2025)</span><span class="label-new">PHEV M</span></div>
+      <p class="desc">Next-gen high-performance M sedan with plug-in hybrid tech. Combines a potent combustion engine with electric boost for blistering acceleration and improved efficiency.</p>
+
+      <div class="specs">
+        <div class="spec">Engine: V8 + Electric Motor (Hybrid)</div>
+        <div class="spec">Power: ~700+ hp (combined)</div>
+        <div class="spec">0-100 km/h: ~3.0s</div>
+      </div>
+
+      <div class="price-row">
+        <div>
+          <div class="price">Est. ₹ 3.2–4.0 Cr*</div>
+          <div class="meta">Luxury performance / Estimate</div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="model-card even">
+    <div class="model-media">
+      <img src="Bmw i4.jpg" alt="BMW i4 M60 2025" width="550" height="350">
+    </div>
+
+    <div class="model-content">
+      <div class="model-title"><span>BMW i4 M60 (2025)</span><span class="label-new">EV M</span></div>
+      <p class="desc">Performance electric Gran Coupé tuned by BMW M — instant torque, adaptive chassis, and a refined interior focused on driver engagement.</p>
+
+      <div class="specs">
+        <div class="spec">Power: ~600 hp (combined)</div>
+        <div class="spec">Range: ~400 km (WLTP est.)</div>
+        <div class="spec">Charging: Fast-charge capable</div>
+      </div>
+
+      <div class="price-row">
+        <div>
+          <div class="price">Est. ₹ 1.1–1.6 Cr*</div>
+          <div class="meta">Premium EV segment</div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="model-card odd">
+    <div class="model-media">
+      <img src="BMW X5.jfif" alt="BMW X5 2025" width="550" height="300">
+    </div>
+
+    <div class="model-content">
+      <div class="model-title"><span>BMW X5 (2025)</span><span class="label-new">Facelift</span></div>
+      <p class="desc">Refined luxury SUV with updated styling, tech upgrades, and new driver assistance features — designed for family comfort and long-distance touring.</p>
+
+      <div class="specs">
+        <div class="spec">Engine: Inline-6 / V8 options</div>
+        <div class="spec">Power: 300 - 530 hp</div>
+        <div class="spec">Seating: 5/Optional 7</div>
+      </div>
+
+      <div class="price-row">
+        <div>
+          <div class="price">Est. ₹ 95 Lakh–1.8 Cr*</div>
+          <div class="meta">Segment: Luxury SUV</div>
+        </div>
+      </div>
+    </div>
+  </article>
+  <article class="model-card even">
+    <div class="model-media">
+      <img src="Bmw m4.jpg" alt="BMW M4 2025" width="550" height="275s">
+    </div>
+
+    <div class="model-content">
+      <div class="model-title"><span>BMW M4 (2025)</span><span class="label-new">New Gen</span></div>
+      <p class="desc">Aggressive coupe with revised aero, sharper chassis, and upgraded electronics — built for track thrills while retaining road usability.</p>
+
+      <div class="specs">
+        <div class="spec">Engine: Twin-turbo inline-6 / Hybrid option</div>
+        <div class="spec">Power: 480 - 540 hp</div>
+        <div class="spec">Transmission: 8-speed Auto / M DCT</div>
+      </div>
+
+      <div class="price-row">
+        <div>
+          <div class="price">Est. ₹ 1.1–1.8 Cr*</div>
+          <div class="meta">Sports coupe range</div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="model-card odd">
+    <div class="model-media">
+      <img src="Bmw i7 m70.jpg" alt="BMW i7 M70 2025" width="550" height="300">
+    </div>
+
+    <div class="model-content">
+      <div class="model-title"><span>BMW i7 M70 (2025)</span><span class="label-new">Electric Luxury</span></div>
+      <p class="desc">Range-topping electric sedan with lavish interior, active comfort systems and high-output electric motors for smooth, silent performance.</p>
+
+      <div class="specs">
+        <div class="spec">Power: ~650 hp (combined)</div>
+        <div class="spec">Range: ~520 km (WLTP est.)</div>
+        <div class="spec">Features: Executive rear, advanced ambient tech</div>
+      </div>
+
+      <div class="price-row">
+        <div>
+          <div class="price">Est. ₹ 2.5–4.0 Cr*</div>
+          <div class="meta">Flagship electric sedan</div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="model-card even">
+    <div class="model-media">
+      <img src="Bmw xm.jpg" alt="BMW XM Label Red 2025" width="550" height="300">
+    </div>
+
+    <div class="model-content">
+      <div class="model-title"><span>BMW XM Label Red (2025)</span><span class="label-new">Performance SUV</span></div>
+      <p class="desc">Ultra-performance hybrid SUV combining V8 power, electric assist, and exclusive styling — a bold statement of luxury and sport.</p>
+
+      <div class="specs">
+        <div class="spec">Engine: V8 + Electric</div>
+        <div class="spec">Power: ~750 hp (Label Red)</div>
+        <div class="spec">Special: Limited production</div>
+      </div>
+
+      <div class="price-row">
+        <div>
+          <div class="price">Est. ₹ 5.0 Cr+*</div>
+          <div class="meta">Ultra-luxury / Limited</div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="model-card odd">
+    <div class="model-media">
+      <img src="BMW 2 series gran couple.jpg" alt="BMW Series Gran Coupe 2025" width="550" height="275">
+    </div>
+
+    <div class="model-content">
+      <div class="model-title"><span>BMW 2 Series Gran Coupé (2025)</span><span class="label-new">Compact Sedan</span></div>
+      <p class="desc">Youthful compact four-door coupe with sporty dynamics, efficient powertrains, and tech-rich cabin — ideal for city drivers who want style and performance.</p>
+
+      <div class="specs">
+        <div class="spec">Engine: 1.5L / 2.0L turbo options</div>
+        <div class="spec">Power: 135 - 260 hp</div>
+        <div class="spec">Trim: Sport / M Performance</div>
+      </div>
+
+      <div class="price-row">
+        <div>
+          <div class="price">Est. ₹ 40–55 Lakh*</div>
+          <div class="meta">Compact premium segment</div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+</section>
+
+<footer class="site-footer">
+      <p style="color:white;text-align:center;">Driven by Passion.<br> Born to Perform. Discover the latest BMW models, technology and ownership experiences — tailored for those who demand excellence.</p>
+
+  <div class="footer-bottom">
+    <div style="margin-top:6px;color:#666;font-size:13px">*All prices are estimates. Please check your local dealer for exact on-road pricing & availability.</div>
+    <div>© 2025 Glory of BMW | Designed & Developed by <strong>Desai Ruhi Rahimbhai </strong></div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About BMW</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: black;
+      color: white;
+      font-family: Arial, sans-serif;
+      overflow-x: hidden;
+    }
+
+  header.site-header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+    padding:5px 48px;
+    border-bottom:1px solid rgba(255,255,255,0.06);
+    background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent);
+    top:0;
+    z-index:50;
+  }
+  .brand { display:flex; align-items:center; gap:14px; }
+  .brand img{ width:68px; height:50px; object-fit:contain; border-radius:6px; background:#111; padding:6px; }
+  .brand h1{ margin:0; font-size:20px; letter-spacing:1.6px; color:deepskyblue; font-weight:800; }
+  nav.primary{ display:flex; gap:18px; align-items:center; }
+  nav.primary a{ color:#fff; text-decoration:none; font-weight:600; opacity:0.9; }
+  nav.primary a:hover{ color:deepskyblue; text-decoration:none; }
+
+    @keyframes glow {
+      0% { text-shadow: 0 0 5px skyblue; }
+      50% { text-shadow: 0 0 20px skyblue; }
+      100% { text-shadow: 0 0 5px skyblue; }
+    }
+
+    .page-head {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 40px;
+      color: skyblue;
+      animation: glow 2.5s infinite;
+      text-transform: uppercase;
+    }
+
+    .container {
+      width: 80%;
+      margin: auto;
+      padding: 20px;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h2 { 
+      color: skyblue;
+      border-left: 5px solid skyblue;
+      padding-left: 10px;
+      margin-top: 40px;
+      font-size: 28px;
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    p, ul {
+      font-size: 18px;
+      line-height: 28px;
+      color: silver;
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    .box {
+      border: 2px solid skyblue;
+      padding: 20px;
+      border-radius: 10px;
+      margin-top: 15px;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    .icons {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      margin-top: 15px;
+    }
+
+    .icons img {
+      animation: slideIn 2s ease-in-out;
+	  border-radius:6px;
+    }
+
+    @keyframes slideIn {
+      from { transform: translateX(-200px); opacity: 0; }
+      to { transform: translateX(0); opacity: 1; }
+    }
+	
+    .timeline {
+      border-left: 4px solid skyblue;
+      margin-top: 30px;
+      padding-left: 20px;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    .timeline-item {
+      margin: 25px 0;
+      position: relative;
+    }
+
+    .timeline-item::before {
+      width: 12px;
+      height: 12px;
+      background: skyblue;
+      border-radius: 50%;
+      position: absolute;
+      left: -30px;
+      top: 5px;
+    }
+
+    .year {
+      color: skyblue;
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .contact-box {
+      border: 2px solid skyblue;
+      border-radius: 10px;
+      padding: 20px;
+      width: 60%;
+      margin: auto;
+      margin-top: 40px;
+      animation: fadeIn 2s ease-in-out;
+    }
+    .contact-box input, .contact-box textarea {
+      width: 90%;
+      padding: 10px;
+      margin-top: 10px;
+      border: 2px solid gray;
+      background: black;
+      color: white;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+    .contact-box button {
+      background: skyblue;
+      color: black;
+      border: none;
+      padding: 10px 25px;
+      font-weight: bold;
+      border-radius: 5px;
+      margin-top: 10px;
+      cursor: pointer;
+    }
+    .contact-box button:hover { background: white; }
+
+    footer {
+      background-color: black;
+      border-top: 3px solid skyblue;
+      text-align: center;
+      color: white;
+    }
+
+    footer img {
+      width: 70px;
+      display: block;
+    }
+
+    footer a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    footer a:hover { color: deepskyblue; }
+
+    .footer-line {
+      width: 120px;
+      height: 2px;
+      background-color: grey;
+    }
+
+    .names {
+      font-size: 18px;
+      margin-top: 5px;
+      color: silver;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+<header class="site-header">
+  <div class="brand">
+    <img src="bmw logo.png" alt="BMW Logo">
+    <h1>Glory of BMW</h1>
+  </div>
+
+  <nav class="primary" aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="Cars.html">Cars</a>
+    <a href="Bike.html">Bikes</a>
+    <a href="Services.html">Services</a>
+    <a href="About us.html"style="color: deepskyblue;">About</a>
+    <a href="Contact us.html">Contact</a>
+     </nav>
+</header> <hr>
+
+<h1 class="page-head">THE SOUL OF BMW</h1>
+
+
+<div class="container">
+  <h2>Who We Are</h2>
+  <p>
+    BMW (Bayerische Motoren Werke) is a German luxury company famous for high-performance cars and superbikes.
+    BMW stands for power, safety, premium comfort, and intelligent technology.
+  </p>
+  <div class="icons">
+   <img src="Bmw 65.jpg" alt="Bmw 65" width="550" height="400">
+  </div>
+   <h2>BMW Cars</h2>
+  <div class="box">
+    <ul>
+      <li><b>BMW 3 Series</b> – Smart sedan with comfort & technology.</li>
+      <li><b>BMW X5</b> – Strong luxury SUV for families.</li>
+      <li><b>BMW M5</b> – Racing speed and premium interior.</li>
+      <li><b>BMW i8 & i7</b> – Electric hybrid futuristic cars.</li>
+    </ul>
+  </div>
+
+  <h2>BMW Superbikes</h2>
+  <div class="icons">
+  </div>
+  <div class="box">
+    <ul>
+      <li>S1000RR – Famous for racing and top speed.</li>
+      <li>GS Adventure – Built for long rides & mountains.</li>
+      <li>BMW R18 – Classic cruiser style bike.</li>
+    </ul>
+  </div>
+
+  <h2>BMW in India</h2>
+  <p>
+    BMW came to India in 2007 and now has showrooms in Ahmedabad, Mumbai, Delhi, Pune, Hyderabad and more.
+  </p>
+  <ul>
+    <li>Luxury Showrooms & Test Drive Experience</li>
+    <li>BMW Financial Services for easy EMI</li>
+    <li>Service centers & premium customer care</li>
+  </ul>
+  <h2>Marketing Strategy</h2>
+  <ul>
+    <li>Celebrity promotions & events</li>
+    <li>Adventure and racing events</li>
+    <li>Social media branding & digital ads</li>
+    <li>Premium showroom experience</li>
+  </ul>
+  <h2>Awards & Achievements</h2>
+  <ul>
+    <li>Car of the Year – multiple years</li>
+    <li>Best Performance Sedan – BMW M5</li>
+    <li>Best Electric Innovation – BMW i8</li>
+    <li>Top international safety ratings</li>
+  </ul>
+  <h2>Frequently Asked Questions</h2>
+  <p><b>Q: Are BMW cars safe?</b><br>Yes. They have world-class safety technology.</p>
+  <p><b>Q: Does BMW make electric cars?</b><br>Yes, like BMW i8 and i7.</p>
+  <p><b>Q: Popular BMW in India?</b><br>BMW X5, 3 Series, and GS Bike.</p>
+  <h2>BMW Timeline</h2>
+  <div class="timeline">
+    <div class="timeline-item"><span class="year">1916</span> – BMW started in Germany.</div>
+    <div class="timeline-item"><span class="year">1923</span> – First BMW motorcycle.</div>
+    <div class="timeline-item"><span class="year">1933</span> – First BMW car.</div>
+    <div class="timeline-item"><span class="year">2007</span> – BMW India launched.</div>
+    <div class="timeline-item"><span class="year">2025</span> – Electric & hybrid future.</div>
+  </div>
+  <h2>Contact BMW</h2>
+  <p>
+     📍 Ahmedabad, Gujarat<br>
+     ✉ support@bmw.com<br>
+     ☎ +91 98765 43210
+  </p>
+</div>
+<footer>
+  <p style="font-size:20px;">Driven by Passion | Born to Perform</p>
+  <p>BMW builds machines that change the world — luxury, power and innovation.</p>
+
+    <div class="footer-links">
+       <ul>
+        <a href="index.html">Home </a> |
+        <a href="Cars.html">Car </a> |
+        <a href="Bikes.html">Bike </a> |
+        <a href="Services.html">Services </a> |
+        <a href="Contact us.html">Contact </a> 
+      </ul>
+    </div>
+
+  <p class="names">
+    Designed By:~ <b>Desai Ruhi Rahimbhai</b> & <b>Shaikh Sayema Tabassum</b>
+
+  <p class="footer-bottom">© 2025 BMW India — All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

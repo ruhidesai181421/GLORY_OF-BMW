@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Glory of BMW</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: black;
+      color: white;
+    }
+  header.site-header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+    padding:5px 48px;
+    border-bottom:1px solid rgba(255,255,255,0.06);
+    background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent);
+    top:0;
+    z-index:50;
+  }
+  .brand { display:flex; align-items:center; gap:14px; }
+  .brand img{ width:68px; height:50px; object-fit:contain; border-radius:6px; background:#111; padding:6px; }
+  .brand h1{ margin:0; font-size:20px; letter-spacing:1.6px; color:deepskyblue; font-weight:800; }
+  nav.primary{ display:flex; gap:18px; align-items:center; }
+  nav.primary a{ color:white; text-decoration:none; font-weight:600; opacity:0.9; }
+  nav.primary a:hover{ color:deepskyblue; text-decoration:none; }
+
+    .contact-section {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .contact-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 30px;
+    }
+
+    .contact-form, .feedback-form {
+      background: black;
+      border: 2px solid white;
+      border-radius: 10px;
+      padding: 20px;
+      width: 300px;
+      text-align: left;
+    }
+
+    .contact-form h3, .feedback-form h3 {
+      text-align: center;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    input, textarea, select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid white;
+      border-radius: 5px;
+      background: black;
+      color: white;
+    }
+
+    button {
+      margin-top: 15px;
+      width: 100%;
+      padding: 10px;
+      background: white;
+      color: black;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: gray;
+    }
+
+    .contact-info {
+      width: 300px;
+      text-align: left;
+      border: 2px solid white;
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .contact-info h3 {
+      margin-bottom: 10px;
+      text-decoration: underline;
+    }
+    #thankyou {
+      text-align: center;
+      margin-top: 5px;
+      padding: 5px;
+      border-top: 1px solid white;
+      display: none;
+   }
+
+    #thankyou:target {
+      display: block;
+    }
+
+    footer {
+      background: black;
+      text-align: center;
+      padding: 5px;
+      border-top: 1px solid white;
+      margin-top: 5px;
+    }
+
+    footer h3 {
+      margin: 10px 0;
+      font-size: 22px;
+      letter-spacing: 1px;
+    }
+
+    footer p {
+      margin: 5px 0;
+    }
+	   footer a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    footer a:hover { color: deepskyblue; }
+
+    .footer-line {
+      width: 120px;
+      height: 2px;
+      background-color: grey;
+    }
+
+    .footer-slogan {
+      margin-top: 15px;
+      font-style: italic;
+      font-size: 18px;
+      letter-spacing: 1px;
+    }
+
+    .footer-bottom {
+      margin-top: 20px;
+      font-size: 15px;
+    }
+	
+	
+.social-icons a {
+  font-size: 28px;
+  margin: 10px;
+  text-decoration: none;
+}
+
+.social-icons a.facebook {
+  color: blue; 
+}
+
+.social-icons a.instagram {
+  color: deeppink;
+}
+
+.social-icons a.twitter {
+  color: skyblue; 
+}
+
+.social-icons a.youtube {
+  color: red; 
+}
+
+.social-icons a:hover {
+  opacity: 0.7;
+}
+</style>
+
+</head>
+
+<body>
+<header class="site-header">
+  <div class="brand">
+    <img src="bmw logo.png" alt="BMW Logo">
+    <h1>Glory of BMW</h1>
+  </div>
+
+  <nav class="primary" aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="Cars.html">Cars</a>
+    <a href="Bike.html">Bikes</a>
+    <a href="Services.html">Services</a>
+    <a href="About us.html">About</a>
+    <a href="Contact us.html" style="color:deepskyblue;">Contact</a>
+     </nav>
+</header> <hr>
+
+  <section class="contact-section">
+    <h2>Contact & Feedback</h2>
+    <p>We’d love to hear from you! Whether it’s feedback, support, or partnership inquiries — our BMW team is always here for you.</p>
+
+    <div class="contact-container">
+      <form class="contact-form" action="#thankyou">
+        <h3>Get in Touch</h3>
+
+        <label>Full Name</label>
+        <input type="text" name="name" placeholder="Enter your name" required>
+
+        <label>Email</label>
+        <input type="email" name="email" placeholder="Enter your email" required>
+
+        <label>Subject</label>
+        <input type="text" name="subject" placeholder="Enter subject">
+
+        <label>Message</label>
+        <textarea name="message" rows="5" placeholder="Write your message here..."></textarea>
+
+        <button type="submit" onclick="alert('Thankyou for Submit')">Submit</button>
+      </form>
+
+      <form class="feedback-form" action="#thankyou">
+        <h3>Feedback</h3>
+        <p>Rate your BMW experience:</p>
+		 <textarea rows="3" placeholder="Rate..."></textarea>
+
+        <label>Rate Our Service</label>
+        <select name="rating" required>
+          <option value="">Choose</option>
+          <option>Excellent</option>
+          <option>Good</option>
+          <option>Average</option>
+          <option>Poor</option>
+        </select>
+
+        <label>Your Feedback</label>
+        <textarea rows="5" placeholder="Tell us what we can improve..."></textarea>
+
+        <button type="submit" onclick="alert('Thankyou for Feedback')">Send Feedback</button>
+      </form>
+
+      <div class="contact-info">
+        <h3>Showroom Address</h3>
+        <p><strong>BMW Ahmedabad Showroom</strong></p>
+        <p>SG Highway, Ahmedabad, Gujarat, India</p>
+        <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+        <p><i class="fa-solid fa-envelope"></i> contact@bmwglory.com</p>
+		
+		<div class="social-icons">
+  <a href="https://facebook.com/BMW" target="_blank" class="facebook"><i class="fab fa-facebook-f"></i></a>
+  <a href="https://instagram.com/BMW" target="_blank" class="instagram"><i class="fab fa-instagram"></i></a>
+  <a href= "https://twitter.com/BMW" target="_blank" class="twitter"><i class="fab fa-twitter"></i></a>
+  <a href= "https://youtube.com/BMW"target="_blank" class="youtube"><i class="fab fa-youtube"></i></a>
+</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="thankyou">
+    <h2>Thank You!</h2>
+    <p>Your message or feedback has been received.<br>Our BMW team will connect with you shortly.</p>
+  </section>
+
+  <footer>
+    <h3>Driven by Passion. Born to Perform.</h3>
+    <p>Glory of BMW – Experience the perfect fusion of luxury, innovation, and power.</p>
+    <p>From precision engineering to timeless design, every BMW defines excellence on every road.</p>
+
+    <div class="footer-slogan">Stay Connected with BMW | Follow, Drive, Inspire.</div>
+	<div class="footer-links">
+       <ul>
+        <a href="index.html">Home </a> |
+        <a href="Cars.html">Car </a> |
+        <a href="Bikes.html">Bike </a> |
+        <a href="Services.html">Services </a> |
+        <a href="About us.html">About </a> 
+      </ul>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Glory of BMW | Designed & Developed by <strong>Desai Ruhi Rahimbhai</strong></p>
+    </div>
+  </footer>
+</body>
+</html>
